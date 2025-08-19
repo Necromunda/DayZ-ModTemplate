@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<modded_inputs>
+    <inputs>
+        <actions>
+			<input name="@MODPREFIXOpenMenu" loc="Open interface" />
+        </actions>
+		<sorting name="@modname" loc="@Modname">
+			<input name="@MODPREFIXOpenMenu"/>
+		</sorting>
+    </inputs>
+    <preset>
+		<input name="@MODPREFIXOpenMenu">
+            <btn name="kP" />
+        </input>
+    </preset>
+</modded_inputs>

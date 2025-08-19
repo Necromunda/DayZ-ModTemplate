@@ -1,0 +1,11 @@
+{
+    "Departments": [{
+        "DepartmentName": "Credits",
+        "Sections": [{
+            "SectionName": "Developers",
+            "SectionLines": [
+                "@Modname mod by @Modauthor"
+            ]
+        }]
+    }]
+}
